@@ -3,6 +3,8 @@
 Network-wide ad and tracker blocking for my home network, running in a lightweight Proxmox LXC container and extended to all my devices anywhere through Tailscale.
 
 > Part of my homelab, where I practice infrastructure, networking and DevOps skills on a Proxmox mini PC.
+> <img width="1556" height="862" alt="image" src="https://github.com/user-attachments/assets/4d0cc9a4-714c-4240-b0cc-85056a130f25" />
+
 
 ## Architecture
 
